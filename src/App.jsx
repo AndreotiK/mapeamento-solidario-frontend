@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import { AccessibilityProvider } from './context/AccessibilityContext';
 import AccessibilityDrawer from './components/AccessibilityDrawer';
 import LibrasModal from './components/LibrasModal';
@@ -16,7 +16,7 @@ import CadastroMoradorCompleto from './pages/gestor/CadastroMoradorCompleto';
 function App() {
   return (
     <AccessibilityProvider>
-      <BrowserRouter>
+      <HashRouter>
         <AccessibilityDrawer />
         <LibrasModal />
 
@@ -35,7 +35,7 @@ function App() {
           <Route path="/gestor/cadastro-completo" element={<CadastroMoradorCompleto />} />
           <Route path="/gestor/cadastro-imovel" element={<CadastroImovel />} />
         </Routes>
-      </BrowserRouter>
+      </HashRouter>
     </AccessibilityProvider>
   );
 }
